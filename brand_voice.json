@@ -1,0 +1,10 @@
+{
+  "tone": "warm, empowering, conversational",
+  "audience": "Filipino women entrepreneurs aged 25-40",
+  "industry": "AI automation and social media marketing",
+  "example_posts": [
+    "We help small businesses grow with AI tools that actually work.",
+    "Your brand deserves to be seen — let AI do the heavy lifting."
+  ],
+  "banned_words": ["cheap", "hustle", "grind", "fake it"]
+}
