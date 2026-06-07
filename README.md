@@ -1,4 +1,4 @@
-# Label AI Engagement Reply Bot
+# Rana Mahmod Engagement Reply Bot
 
 Automatically reads social media comments from a CSV, categorizes them, drafts on-brand replies, flags urgent issues, logs everything to Google Sheets, and sends Gmail alerts for comments that need immediate attention.
 
